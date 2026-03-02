@@ -1,0 +1,7 @@
+{
+  "name": "NALA - Trusted Local Access",
+  "description": "A trust-driven platform connecting you with verified nearby runners to solve urgent, real-world problems end-to-end.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
